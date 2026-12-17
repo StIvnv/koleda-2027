@@ -152,13 +152,18 @@ h2{ margin:0; font-size:clamp(34px,8vw,48px); line-height:1.1; }
   transform:scale(0); transition:transform .45s cubic-bezier(.3,1.4,.5,1) .25s;
 }
 .stop.in .dot{ transform:scale(1); }
-.stop h3{ margin:0; font-size:30px; line-height:1.1; color:var(--gold); }
-.stop p{ margin:8px 0 0; font-size:17px; line-height:1.55; }
+.kicker{ margin:0 0 4px; font-size:13px; line-height:1.35; letter-spacing:.12em; text-transform:uppercase; font-weight:600; opacity:.9; }
+.kicker .num{ color:var(--gold); }
+.stop h3{ margin:0; font-size:32px; line-height:1.1; color:var(--gold); }
+.stop p:not(.kicker){ margin:8px 0 0; font-size:17px; line-height:1.55; }
 
 /* ---------- финал ---------- */
 .closing{ background:var(--red); padding:56px 24px 64px; text-align:center; }
-.sign-lead{ margin:0; font-size:17px; opacity:.9; }
-.sign{ margin:6px 0 0; font-size:clamp(30px,7vw,40px); line-height:1.15; }
+.depart{ color:var(--gold); }
+.wish{ margin:18px auto 0; max-width:30em; font-size:17px; line-height:1.55; }
+.bon{ margin:22px 0 0; font-size:clamp(24px,5.6vw,30px); line-height:1.2; }
+.rule2{ width:40px; height:1px; border:0; background:var(--gold); margin:28px auto 18px; }
+.sign{ margin:0; font-size:clamp(24px,5.6vw,30px); line-height:1.15; }
 .org2{ margin:10px 0 0; font-size:14px; line-height:1.45; opacity:.85; }
 .actions{ margin:32px 0 0; display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
 .btn{
@@ -267,34 +272,39 @@ h2{ margin:0; font-size:clamp(34px,8vw,48px); line-height:1.1; }
 
 <section class="wishes" id="pozhelania">
   <div class="wrap">
-    <h2 class="serif">Пет спирки през 2027</h2>
+    <h2 class="serif">Пет задължителни гари през 2027 г.</h2>
     <p class="lead">Пожеланията ни за новата година, подредени по маршрута ѝ.</p>
     <ol class="route">
       <span class="line" aria-hidden="true"></span>
       <li class="stop">
         <span class="dot" aria-hidden="true"></span>
-        <h3 class="serif">Здраве</h3>
-        <p>Най-напред здраве — за вас и за хората до вас. Всичко останало се подрежда след него.</p>
+        <p class="kicker"><span class="num">1.</span> Влакът потегля от начална гара</p>
+        <h3 class="serif">„Здраве“</h3>
+        <p>Преди всичко здраве – за Вас и за хората, които обичате. От тази гара започва всяко хубаво пътуване.</p>
       </li>
       <li class="stop">
         <span class="dot" aria-hidden="true"></span>
-        <h3 class="serif">Спокойствие</h3>
-        <p>Пътувания без закъснения, срещи без бързане и вечери, в които телефонът остава настрана.</p>
+        <p class="kicker"><span class="num">2.</span> Задължително спира на гара</p>
+        <h3 class="serif">„Спокойствие“</h3>
+        <p>Пътувания без закъснения, срещи без бързане и вечери, в които телефонът остава настрана, а времето е споделено с любимите хора.</p>
       </li>
       <li class="stop">
         <span class="dot" aria-hidden="true"></span>
-        <h3 class="serif">Нови посоки</h3>
-        <p>Идеи, които да ви увлекат, проекти, които да доведете докрай, и признание за свършената работа.</p>
+        <p class="kicker"><span class="num">3.</span> Продължава през гара</p>
+        <h3 class="serif">„Вдъхновение“</h3>
+        <p>Нови идеи, които да Ви увлекат, проекти, които да доведете докрай, удовлетворение от постигнатото и заслужено признание за свършената работа.</p>
       </li>
       <li class="stop">
         <span class="dot" aria-hidden="true"></span>
-        <h3 class="serif">Добра компания</h3>
-        <p>Колеги, с които работата е лека, и приятели, с които времето минава неусетно.</p>
+        <p class="kicker"><span class="num">4.</span> По-дълъг престой на гара</p>
+        <h3 class="serif">„Веселие“</h3>
+        <p>Колеги, с които работата върви леко, приятели, с които времето минава неусетно, и безброй поводи за усмивки и споделени радости.</p>
       </li>
       <li class="stop">
         <span class="dot" aria-hidden="true"></span>
-        <h3 class="serif">Нови гари</h3>
-        <p>Да стигнем заедно до места, за които днес само мечтаем. Влакът за 2027 вече тръгва.</p>
+        <p class="kicker"><span class="num">5.</span> Следваща гара</p>
+        <h3 class="serif">„Мечти“</h3>
+        <p>Да достигнем заедно до места, за които днес само мечтаем. И нека всяка достигната гара бъде начало на ново вълнуващо пътуване.</p>
       </li>
     </ol>
   </div>
@@ -304,7 +314,10 @@ h2{ margin:0; font-size:clamp(34px,8vw,48px); line-height:1.1; }
 
 <section class="closing">
   <div class="wrap">
-    <p class="sign-lead">С топли пожелания,</p>
+    <h2 class="depart serif">Влакът за 2027 г. вече потегля!</h2>
+    <p class="wish">Нека сигналите по пътя бъдат зелени, посоката – вярна, спътниците – добри, а щастливите мигове – без разписание!</p>
+    <p class="bon serif">Светли празници и на добър път през 2027 година!</p>
+    <hr class="rule2" aria-hidden="true">
     <p class="sign serif">екипът на катедра „Железопътна техника“</p>
     <p class="org2">Факултет по транспорта, Технически университет – София</p>
     <div class="actions">
